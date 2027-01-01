@@ -129,7 +129,7 @@
   &nbsp;
   <a href="mailto:mdpraneel@gmail.com"><img src="https://img.shields.io/badge/EMAIL-DIRECT_DISPATCH-0d1117?style=for-the-badge&logo=gmail&logoColor=00FF41&labelColor=000000" alt="Email" /></a>
   &nbsp;
-  <a href="https://x.com/im_prannel"><img src="https://img.shields.io/badge/X-FOLLOW-0d1117?style=for-the-badge&logo=x&logoColor=00FF41&labelColor=000000" alt="X" /></a>
+  <a href="https://x.com/praneel_d9515"><img src="https://img.shields.io/badge/X-FOLLOW-0d1117?style=for-the-badge&logo=x&logoColor=00FF41&labelColor=000000" alt="X" /></a>
   &nbsp;
   <a href="https://github.com/mdpraneel-ai?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-EXPLORE-0d1117?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=000000" alt="Repositories" /></a>
 </p>
